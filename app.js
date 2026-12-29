@@ -336,12 +336,12 @@ function applyTranslations() {
   if (descEl) descEl.setAttribute('content', meta.description);
   syncLangBadges(state.lang);
 
-  $('[data-i18n]').forEach((el) => {
+  $$('[data-i18n]').forEach((el) => {
     const key = el.getAttribute('data-i18n');
     if (dict[key]) el.textContent = dict[key];
   });
 
-  $('[data-i18n-html]').forEach((el) => {
+  $$('[data-i18n-html]').forEach((el) => {
     const key = el.getAttribute('data-i18n-html');
     if (dict[key]) el.innerHTML = dict[key];
   });

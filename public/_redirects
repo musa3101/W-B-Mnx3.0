@@ -1,7 +1,6 @@
 /index-en.html /?lang=en 301
-/planes /planes.html 301
-/planes/ /planes.html 301
-/planes/index.html /planes.html 301
-/planes/index-en.html /planes.html?lang=en 301
-/project.html /proyecto.html 301
-/project-en.html /proyecto.html?lang=en 301
+/planes/ /planes 301
+/planes/index.html /planes 301
+/planes/index-en.html /planes?lang=en 301
+/project.html /proyecto 301
+/project-en.html /proyecto?lang=en 301

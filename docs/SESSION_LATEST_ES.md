@@ -1,13 +1,18 @@
 # Resumen de Sesión - W-B-MNX3.0 (MyNext v3)
 
 ## ¿Qué se ha hecho hoy?
-1. **Creación del proyecto independiente MyNext v3.0**:
-   - Migrado el rediseño completo desde `mynext/nuevo rediseño/` a esta carpeta independiente (`W-B-MNX3.0`).
-   - Configurado Vite multipágina (`vite.config.ts` y `package.json`) y activos en `public/brand/`.
-   - Añadida infraestructura de despliegue estático para Cloudflare Pages (`public/_headers`, `public/_redirects`, `public/robots.txt`, `public/sitemap.xml`, `public/site.webmanifest`).
-   - Aplicados micro-ajustes de código y SEO (etiquetas `canonical` y `og:image` absoluto, traducción de `<title>` y `description`, `event.origin` exacto en `reservar.js`, `.case-card__body` en `proyecto.js` y corrección de claves en `cookies.html`/`legal.js`).
-   - Instalados los scripts de Setup 2.0 de Musa (`scripts/`) y configurado repositorio Git en rama `dev`.
+1. **Creación y despliegue inicial de `W-B-MNX3.0`**:
+   - Migrado el rediseño v3.0 completo con Vite multipágina, activos en `public/brand/` y Setup 2.0 completo (`setup.sh`, `scripts/session-start.sh`, `mini-merge.sh`, `session-end.sh`, `docs/`).
+   - Configurado despliegue en Cloudflare Pages (`w-b-mnx3-0.pages.dev`).
+2. **Corrección del bucle en `/planes` y Pretty URLs**:
+   - Eliminada la regla `/planes /planes.html 301` de `public/_redirects` que provocaba un bucle infinito con Pretty URLs de Cloudflare Pages.
+   - Alineados `public/sitemap.xml`, `<link rel="canonical">` y `og:url` a las URLs limpias (`/planes`, `/proyecto`, `/reservar`, `/aviso-legal`, `/privacidad`, `/cookies`).
+   - Añadido `X-Robots-Tag: noindex, nofollow` temporal en `public/_headers` mientras esté en `w-b-mnx3-0.pages.dev`.
+3. **Auditoría multi-agente (funcional, full responsive y Setup/SEO/AGENT.md) y correcciones**:
+   - `data.js`: corregido `initContactDraftMemory` para no borrar el borrador del formulario si falla la validación.
+   - `styles.css`: ajustados inputs a `1rem` (`16px`) para evitar zoom automático en iOS Safari, objetivos táctiles móviles `>=44px`, y protecciones responsive `@media (max-width: 380px)` en header, drawer móvil, `.mc-pill` y `#proceso`.
+   - Subpáginas HTML: añadido `.cta-short` en botones de cabecera para móviles pequeños y `og:url`/`og:image` en páginas legales.
 
 ## Qué queda pendiente
-- Conectar o publicar en Cloudflare Pages cuando decidas hacer la transición desde el repositorio anterior.
-- Decidir si en el footer de `index.html` mantienes el envío `mailto:` o dejas únicamente el acceso a cita/llamada.
+- Subir estos cambios de `dev` a `main` tras confirmación (`"Tienes mi OK, haz el merge"`) y re-verificar `/planes` en vivo.
+- Al conectar el dominio final `mynextbymusa.com`, retirar `X-Robots-Tag: noindex, nofollow` de `public/_headers`.

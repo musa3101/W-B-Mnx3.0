@@ -1356,8 +1356,6 @@ export function initContactDraftMemory(formEl) {
     const el = formEl.elements?.[field];
     if (el) el.addEventListener('input', persist);
   });
-  formEl.addEventListener('submit', clear);
-
   return { clear };
 }
 

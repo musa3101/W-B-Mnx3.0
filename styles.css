@@ -1684,8 +1684,8 @@ html[data-theme="light"] .solution-card--ember {
 }
 
 .carousel-btn {
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   border-radius: 6px;
   border: 1.5px solid var(--line-strong);
   background: transparent;
@@ -3109,8 +3109,8 @@ html[data-theme="light"] .tdnn__star {
   }
 
   .mobile-burger {
-    width: 38px;
-    height: 38px;
+    width: 44px;
+    height: 44px;
   }
 
   .mc-pill--header {
@@ -5189,5 +5189,64 @@ button.filter-chip:not([data-filter]):active {
     opacity: 1 !important;
     transform: none !important;
     animation: none !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .mc-container,
+  .header-inner {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .logo-desktop {
+    height: 26px;
+  }
+
+  .mc-pill {
+    max-width: 100%;
+    padding-left: 16px;
+    gap: 10px;
+    font-size: 0.74rem;
+  }
+
+  .mc-pill__label {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .mc-pill--header {
+    padding-left: 12px;
+    gap: 6px;
+    font-size: 0.68rem;
+  }
+
+  .mobile-drawer__panel {
+    padding: 18px;
+  }
+
+  .mobile-drawer__top {
+    gap: 8px;
+  }
+
+  .drawer-logo {
+    height: 26px;
+  }
+
+  .mobile-drawer__top-actions {
+    gap: 6px;
+  }
+
+  .process-panel {
+    padding: 28px 0 36px;
+  }
+
+  .process-panel__inner {
+    gap: 16px;
+  }
+
+  .process-deliverables {
+    grid-template-columns: 1fr;
+    gap: 8px;
   }
 }

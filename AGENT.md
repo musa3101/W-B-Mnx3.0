@@ -1,4 +1,4 @@
-# AGENT.md — `nuevo rediseño/` (MyNext by Musa)
+# AGENT.md — `W-B-MNX3.0` (MyNext by Musa v3.0)
 
 Guía de contexto rápido para cualquier agente o sesión futura que continúe este rediseño.
 
@@ -15,7 +15,7 @@ Guía de contexto rápido para cualquier agente o sesión futura que continúe e
 
 ## 1. Qué es esta carpeta
 - Rediseño completo de **mynextbymusa.com** inspirado en la estructura editorial de `marcocreativo.es` pero adaptado al contenido real, clientes y Brand Book oficial **`MNX-V2.0`** de Musa.
-- **Aislamiento**: todo vive en `nuevo rediseño/`. No se modifica la web en producción (`main`) ni los archivos originales de `dev` fuera de esta carpeta hasta que Musa escriba explícitamente: `"Tienes mi OK, haz el merge"`.
+- **Repositorio independiente (`W-B-Mnx3.0`)**: este proyecto vive aislado en `/Users/musa/Documents/COOKINGG!/W-B-MNX3.0` con Vite multipágina, `public/` y Setup 2.0 de Musa (`dev` como rama de trabajo; nunca tocar `main` ni hacer merge/push sin `"Tienes mi OK, haz el merge"` y doble confirmación).
 - **REGLA INVIOLABLE — HERO Y PORTADA (`index.html`)**:
   - **El Hero (`#inicio`) de `index.html` NO SE TOCA** (estructura, banner cutout panorámico, composición, tipografía y comportamiento congelados).
   - **`index.html` (Inicio) NUNCA lleva precios ni la mini-sección de servicios extra/independientes**: toda la información de tarifas, planes, `NextCare`, `Nextool` y servicios complementarios vive exclusivamente en `planes.html`.
@@ -75,7 +75,10 @@ Todas las páginas incluyen un script inline en `<head>` que restaura tema, `col
 - **`localStorage['mynext-v3-filter']`**: último filtro de proyectos seleccionado (`all` / `hospitality` / `local`).
 - **`sessionStorage['mynext-v3-contact-draft']`**: borrador automático del formulario de contacto (`email`, `message`), restaurado al recargar y limpiado al enviar.
 
-## 6. Despliegue de Preview (Cloudflare Pages)
+## 6. Despliegue en Cloudflare Pages (`w-b-mnx3-0.pages.dev`)
+- **Nota importante antes de conectar `mynextbymusa.com`:** `public/_headers` incluye temporalmente `X-Robots-Tag: noindex, nofollow` para evitar indexar `w-b-mnx3-0.pages.dev`. Retirar esa línea cuando se pase al dominio final.
+
+### Historial de Preview previo
 - Rama aislada: **`origin/preview-rediseno`**
 - URL pública de prueba (no indexada): `https://preview-rediseno.mynextbymusa.pages.dev/`
 - Protección obligatoria en `preview-rediseno`:

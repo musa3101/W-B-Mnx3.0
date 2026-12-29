@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark light" />
+  <meta name="theme-color" id="mnx-theme-color" content="#061B2E" />
+  <title>Reservar Primera Consulta — MyNext by Musa</title>
+  <meta name="description" content="Reserva tu primera consulta gratuita con MyNext by Musa directamente en el calendario, sin salir de nuestra web." />
+  <link rel="icon" type="image/svg+xml" href="/brand/favicon/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/brand/favicon/favicon.ico" />
+  <link rel="canonical" href="https://mynextbymusa.com/reservar.html" />
+  <link rel="apple-touch-icon" href="/brand/favicon/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mynextbymusa.com/reservar.html" />
+  <meta property="og:title" content="Reservar Primera Consulta — MyNext by Musa" />
+  <meta property="og:description" content="Reserva tu primera consulta gratuita con MyNext by Musa directamente en el calendario." />
+  <meta property="og:image" content="https://mynextbymusa.com/brand/favicon/og-shareicon.png" />
+  <link rel="preload" href="/brand/fonts/SpaceGrotesk-Variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/brand/fonts/PlusJakartaSans-Variable.woff2" as="font" type="font/woff2" crossorigin />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('mynext-v3-theme');
+        if (t !== 'dark' && t !== 'light') {
+          var cm = document.cookie.match(/(?:^|;\s*)mnx_theme=(dark|light)(?:;|$)/);
+          t = cm ? cm[1] : null;
+        }
+        var theme = t === 'dark' ? 'dark' : 'light';
+        var root = document.documentElement;
+        root.setAttribute('data-theme', theme);
+        var bg = theme === 'dark' ? '#F5B2C0' : '#061B2E';
+        var cs = theme === 'dark' ? 'light' : 'dark';
+        root.style.colorScheme = cs;
+        var csMeta = document.querySelector('meta[name="color-scheme"]');
+        if (csMeta) csMeta.setAttribute('content', cs);
+        root.style.backgroundColor = bg;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', bg);
+        var p = new URLSearchParams(window.location.search).get('lang');
+        var s = localStorage.getItem('mynext-v3-lang') || localStorage.getItem('mynext-v2-lang');
+        var nav = (navigator.language || '').slice(0, 2).toLowerCase();
+        var l = (p === 'es' || p === 'en' || p === 'de') ? p : (s === 'es' || s === 'en' || s === 'de') ? s : (nav === 'de' || nav === 'en' ? nav : 'es');
+        root.lang = l;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="mnx-safari-chrome-top" aria-hidden="true"></div>
+  <a href="#main-content" class="skip-link" data-i18n="skip">Saltar al calendario</a>
+
+  <!-- CABECERA OFICIAL MYNEXT -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand-logo-link" aria-label="MyNext by Musa — Inicio">
+        <img src="/brand/logos/Logo_Horizontal_Header_Lavanda_FondoClaro.svg" alt="MyNext by Musa" class="logo-desktop logo-for-dark" width="196" height="44" />
+        <img src="/brand/logos/Logo_Horizontal_Header_Naranja_FondoOscuro.svg" alt="MyNext by Musa" class="logo-desktop logo-for-light" width="196" height="44" />
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="./index.html#inicio" class="nav-link" data-i18n="nav.home">INICIO</a>
+        <a href="./index.html#sobre-mi" class="nav-link" data-i18n="nav.about">SOBRE MÍ</a>
+        <a href="./index.html#proyectos" class="nav-link" data-i18n="nav.projects">MIS PROYECTOS</a>
+        <a href="./index.html#proceso" class="nav-link" data-i18n="nav.process">CÓMO TRABAJO</a>
+        <a href="./planes.html" target="_blank" rel="noopener noreferrer" class="nav-link" data-i18n="nav.pricing">PRECIOS ↗</a>
+        <a href="./index.html#contacto" class="nav-link" data-i18n="nav.contact">CONTACTO</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Idioma / Language / Sprache">
+          <button type="button" class="lang-btn is-current" data-lang-btn="es" aria-pressed="true">ES</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">DE</button>
+        </div>
+
+        <button type="button" id="mobile-menu-open" class="mobile-burger" aria-label="Abrir menú" aria-controls="mobile-nav-dialog" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <a href="./index.html" class="mc-pill mc-pill--header">
+          <span class="mc-pill__label" data-i18n="nav.back">VOLVER A LA WEB</span>
+          <span class="mc-pill__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 12H5M11 19l-7-7 7-7" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MENÚ MÓVIL UNIFICADO -->
+  <dialog id="mobile-nav-dialog" class="mobile-drawer" aria-label="Menú de navegación">
+    <div class="mobile-drawer__panel">
+      <img src="/brand/logos/Isotipo_P03C_Mono_Negro.svg" alt="" class="mobile-drawer__watermark logo-for-dark" aria-hidden="true" width="200" height="200" />
+      <img src="/brand/logos/Isotipo_P03C_Mono_Blanco.svg" alt="" class="mobile-drawer__watermark logo-for-light" aria-hidden="true" width="200" height="200" />
+      <div class="mobile-drawer__top">
+        <img src="/brand/logos/Logo_Horizontal_Header_Lavanda_FondoClaro.svg" alt="MyNext by Musa" class="drawer-logo logo-for-dark" width="150" height="34" />
+        <img src="/brand/logos/Logo_Horizontal_Header_Naranja_FondoOscuro.svg" alt="MyNext by Musa" class="drawer-logo logo-for-light" width="150" height="34" />
+        <div class="mobile-drawer__top-actions">
+          <div class="lang-toggle" role="group" aria-label="Idioma / Language / Sprache">
+            <button type="button" class="lang-btn is-current" data-lang-btn="es" aria-pressed="true">ES</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">DE</button>
+          </div>
+          <button type="button" id="mobile-menu-close" class="drawer-close" aria-label="Cerrar menú" autofocus>✕</button>
+        </div>
+      </div>
+      <nav class="mobile-drawer__links">
+        <a href="./index.html#inicio" data-mobile-link data-i18n="nav.home">INICIO</a>
+        <a href="./index.html#sobre-mi" data-mobile-link data-i18n="nav.about">SOBRE MÍ</a>
+        <a href="./index.html#proyectos" data-mobile-link data-i18n="nav.projects">MIS PROYECTOS</a>
+        <a href="./index.html#proceso" data-mobile-link data-i18n="nav.process">CÓMO TRABAJO</a>
+        <a href="./planes.html" target="_blank" rel="noopener noreferrer" data-mobile-link data-i18n="nav.pricing">PRECIOS ↗</a>
+        <a href="./index.html#contacto" data-mobile-link class="is-accent" data-i18n="nav.contact">CONTACTO</a>
+      </nav>
+      <div class="mobile-drawer__footer">
+        <div class="eco-dots" aria-hidden="true">
+          <span class="eco-dot eco-dot--lavender"></span>
+          <span class="eco-dot eco-dot--orange"></span>
+          <span class="eco-dot eco-dot--cobalt"></span>
+        </div>
+        <p>Palma de Mallorca · +34 673 109 486</p>
+        <p>hola@mynextbymusa.com</p>
+        <p>soporte@mynextbymusa.com</p>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main-content" class="booking-page">
+    <div class="mc-container booking-header-wrap">
+      <header class="booking-header">
+        <div class="booking-header__top">
+          <h1 id="booking-heading" class="display-h1 booking-title" data-i18n="bk.title">RESERVA TU CITA</h1>
+          <span id="booking-context-pill" class="booking-context" hidden></span>
+        </div>
+        <p class="booking-lead" data-i18n="bk.lead">
+          Elige día y hora para hablar de tu proyecto.
+        </p>
+      </header>
+    </div>
+
+    <!-- AGENDA A PANTALLA COMPLETA (Full-bleed en móvil, centrada en tablet/desktop) -->
+    <section id="booking-calendar-section" class="booking-stage" aria-label="Agenda de reservas">
+      <div id="my-cal-inline" aria-label="Agenda interactiva para reservar primera consulta"></div>
+    </section>
+
+    <!-- PANTALLA DE AGRADECIMIENTO TRAS CONFIRMAR CITA -->
+    <div class="mc-container booking-success-wrap">
+      <section id="booking-success" class="booking-success" aria-live="polite" hidden>
+        <div class="booking-success__icon" aria-hidden="true">✓</div>
+        <h2 class="display-h2 booking-success__title" data-i18n="ok.title">¡GRACIAS POR RESERVAR!</h2>
+        <p class="booking-success__text" data-i18n="ok.text">
+          Tu primera consulta ha quedado registrada. Revisa tu correo electrónico para ver los detalles de la cita y el enlace de conexión.
+        </p>
+        <div id="booking-success-details" class="booking-success__details" hidden></div>
+        <div class="booking-success__actions">
+          <a href="./index.html" class="mc-pill">
+            <span class="mc-pill__label" data-i18n="ok.homeBtn">VOLVER A LA WEB PRINCIPAL</span>
+            <span class="mc-pill__arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </span>
+          </a>
+          <a href="./index.html#proyectos" class="editorial-link" data-i18n="ok.projectsBtn">VER MIS PROYECTOS</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer case-footer">
+    <div class="mc-container footer-legal">
+      <span>© 2026 MyNext by Musa · Musa Abdul (DNI 55237858T) · Palma de Mallorca</span>
+      <div class="footer-legal__links">
+        <a href="./index.html" data-i18n="nav.home">INICIO</a>
+        <a href="./index.html#proyectos" data-i18n="nav.projects">MIS PROYECTOS</a>
+        <a href="./planes.html" data-i18n="nav.pricing">PRECIOS</a>
+        <a href="./aviso-legal.html" data-i18n="legal.aviso">AVISO LEGAL</a>
+        <a href="./privacidad.html" data-i18n="legal.privacidad">PRIVACIDAD</a>
+        <a href="./cookies.html" data-i18n="legal.cookies">COOKIES</a>
+        <a href="mailto:hola@mynextbymusa.com">HOLA@MYNEXTBYMUSA.COM</a>
+        <a href="mailto:soporte@mynextbymusa.com">SOPORTE@MYNEXTBYMUSA.COM</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- INTERRUPTOR FLOTANTE DUAL-THEME -->
+  <button type="button" id="theme-toggle" class="tdnn" aria-label="Cambiar entre modo Día Azul Oscuro (Naranja) y modo Noche Pomelo-Rosa (Violeta)" aria-pressed="false">
+    <span class="tdnn__orb" aria-hidden="true">
+      <span class="tdnn__star tdnn__star--1"></span>
+      <span class="tdnn__star tdnn__star--2"></span>
+      <span class="tdnn__star tdnn__star--3"></span>
+    </span>
+  </button>
+
+  <script type="module" src="./reservar.js"></script>
+</body>
+</html>

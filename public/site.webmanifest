@@ -1,0 +1,20 @@
+{
+  "name": "MyNext by Musa",
+  "short_name": "MyNext",
+  "icons": [
+    {
+      "src": "/brand/favicon/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/brand/favicon/og-shareicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#061B2E",
+  "background_color": "#061B2E",
+  "display": "standalone",
+  "start_url": "/"
+}
